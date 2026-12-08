@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\boris\\Desktop\\trpo\\pr10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD3F052-9C84-4D68-816C-048B19DFB64A}|pr10\\pr10.csproj|c:\\users\\boris\\desktop\\trpo\\pr10\\pr10\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD3F052-9C84-4D68-816C-048B19DFB64A}|pr10\\pr10.csproj|solutionrelative:pr10\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD3F052-9C84-4D68-816C-048B19DFB64A}|pr10\\pr10.csproj|c:\\users\\boris\\desktop\\trpo\\pr10\\pr10\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0BD3F052-9C84-4D68-816C-048B19DFB64A}|pr10\\pr10.csproj|solutionrelative:pr10\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD3F052-9C84-4D68-816C-048B19DFB64A}|pr10\\pr10.csproj|c:\\users\\boris\\desktop\\trpo\\pr10\\pr10\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD3F052-9C84-4D68-816C-048B19DFB64A}|pr10\\pr10.csproj|solutionrelative:pr10\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 94,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Note.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\trpo\\pr10\\pr10\\Note.cs",
+              "RelativeDocumentMoniker": "pr10\\Note.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\trpo\\pr10\\pr10\\Note.cs",
+              "RelativeToolTip": "pr10\\Note.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA3wBUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T13:03:23.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\trpo\\pr10\\pr10\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "pr10\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\trpo\\pr10\\pr10\\MainWindow.xaml",
+              "RelativeToolTip": "pr10\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T13:02:57.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\boris\\Desktop\\trpo\\pr10\\pr10\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "pr10\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\boris\\Desktop\\trpo\\pr10\\pr10\\MainWindow.xaml.cs",
+              "RelativeToolTip": "pr10\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAuwIsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T13:02:54.58Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 230,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
